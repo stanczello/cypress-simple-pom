@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "run:spec": "cypress run --spec \"cypress/e2e/appointments_booking.cy.js\"",
+    "test": "npm run cypress:run"
+  },
+  "devDependencies": {
+    "cypress": "^15.5.0"
+  }
+}
